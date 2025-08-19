@@ -1,0 +1,2 @@
+Hey there!
+This is my first git where I'm learning
